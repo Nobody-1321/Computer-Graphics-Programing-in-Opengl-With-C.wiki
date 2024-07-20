@@ -13,5 +13,5 @@ la primera vez que interactúe con una base de código opengl tuve la una sensac
 no poder comprender la funcionalidad de las líneas de código que leía.
 
 Mi aversión al no saber es lo que me ha mantenido por meses practicando C++, opengl y álgebra lineal. 
-Se estoy lejos de ser un experto en el área pero me esfuerzo en aprender y este repositorio es pruevba
+Se que estoy lejos de ser un experto en el área pero me esfuerzo en aprender y este repositorio es prueba
 de ello.
