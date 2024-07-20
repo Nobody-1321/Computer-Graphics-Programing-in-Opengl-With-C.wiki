@@ -4,6 +4,7 @@
 
 ------------------
 # Español
+
 [Inicio](Inicio)
 ### Introducción. 
 - [Introducción](intro)
