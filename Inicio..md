@@ -6,7 +6,7 @@ el arte 3d nos encontramos con un mundo complejo y lleno de misterios.
 
 Las apis verbosas, las matemáticas exactas y los lenguajes complejos de manejar, la hacen parecer 
 una disciplina esotérica, reservada para aquellos que perseveran leyendo libros de miles de hojas, para 
-los que no pierden la cordura ante 'un core dump' o para aquellos que gustan de ver videos de 7 u 8 
+los que no pierden la cordura ante un 'core dump' o para aquellos que gustan de ver videos de 7 u 8 
 años atrás de baja calidad. 
 
 la primera vez que interactúe con una base de código opengl tuve la una sensación de extrañeza al 
