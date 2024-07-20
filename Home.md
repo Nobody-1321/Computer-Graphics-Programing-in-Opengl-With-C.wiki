@@ -14,3 +14,5 @@ I know I'm far from being an expert in the area but I strive to learn and this r
 
 --------------------------
 I'm studying English, so if you find a syntax error or a sentence that's not correct, let me know.
+
+The structure of the repository is constantly changing, it will take me a couple of months to have a stable version
