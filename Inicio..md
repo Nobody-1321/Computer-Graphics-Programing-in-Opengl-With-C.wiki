@@ -9,7 +9,7 @@ una disciplina esotérica, reservada para aquellos que perseveran leyendo libros
 los que no pierden la cordura ante un 'core dump' o para aquellos que gustan de ver videos de 7 u 8 
 años atrás de baja calidad. 
 
-la primera vez que interactúe con una base de código opengl tuve la una sensación de extrañeza al 
+la primera vez que interactúe con una base de código opengl tuve una sensación de extrañeza al 
 no poder comprender la funcionalidad de las líneas de código que leía.
 
 Mi aversión al no saber es lo que me ha mantenido por meses practicando C++, opengl y álgebra lineal. 
