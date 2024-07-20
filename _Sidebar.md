@@ -1,5 +1,5 @@
 ### English
-[Home](Home.)
+[Home](Home)
 
 ### Español
-[Inicio](Inicio.)
+[Inicio](Inicio)
