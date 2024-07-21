@@ -7,5 +7,5 @@
 
 [Inicio](Inicio)
 ### Cómo Funciona. 
-- [Introducción](introduccion)
+- [Introducción](introducción)
  - [programa 1](PE_1)
