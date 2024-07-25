@@ -61,3 +61,8 @@
 - `displaw(window, glfwGetTime());` Calls the displaw function to render the scene.
 
 - `glfwSwapBuffers(window);` Swaps the window's buffers, showing the updated content.
+
+
+### programa_2_2
+
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_2.png" alt="program_2_6" style="width: 500px;"/>
