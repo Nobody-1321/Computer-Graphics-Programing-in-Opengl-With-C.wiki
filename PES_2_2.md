@@ -61,3 +61,7 @@
 - `displaw(window, glfwGetTime());` Llama a la función displaw para renderizar la escena.
 
 - `glfwSwapBuffers(window);` Intercambia los buffers de la ventana, mostrando el contenido actualizado.
+
+### programa_2_2
+
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_2.png" alt="program_2_6" style="width: 500px;"/>
