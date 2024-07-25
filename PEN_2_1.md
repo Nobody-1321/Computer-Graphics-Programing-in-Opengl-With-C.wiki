@@ -58,3 +58,8 @@ std::cout << "greenBits " << mode->greenBits << std::endl;
 
 ### Terminate GLFW When the Program Ends:
 `glfwTerminate();:` Releases resources used by GLFW when the program finishes.
+
+
+### programa_2_1
+
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_1.png" alt="program_2_6" style="width: 500px;"/>
