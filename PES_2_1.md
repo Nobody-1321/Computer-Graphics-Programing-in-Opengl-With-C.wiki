@@ -72,4 +72,4 @@ std::cout << "greenBits " << mode->greenBits << std::endl;
 
 ### programa_2_1
 
- <img src="gallery/program_2_6.png" alt="program_2_6" style="width: 500px;"/>
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_1.png" alt="program_2_6" style="width: 500px;"/>
