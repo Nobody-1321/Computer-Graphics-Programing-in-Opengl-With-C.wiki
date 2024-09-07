@@ -48,3 +48,5 @@ Devuelve un GLuint que es el identificador del programa de shader creado.
 - Se verifica si hubo errores de vinculación y, de ser así, se imprimen los logs de errores utilizando checkOpenGLError y printProgramLog.
 
 - Finalmente, se devuelve el identificador del programa de shader.
+
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_4.png" alt="program_2_6" style="width: 500px;"/>
