@@ -13,3 +13,4 @@
 - #### Return:
 `bool:` Returns true if at least one error was found, otherwise, returns false.
 
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_3.png" alt="program_2_6" style="width: 500px;"/>
