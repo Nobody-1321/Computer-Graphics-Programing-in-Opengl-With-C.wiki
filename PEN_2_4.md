@@ -49,3 +49,4 @@ Returns a GLuint which is the identifier of the created shader program.
 
 - Finally, the shader program identifier is returned.
 
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_4.png" alt="program_2_6" style="width: 500px;"/>
