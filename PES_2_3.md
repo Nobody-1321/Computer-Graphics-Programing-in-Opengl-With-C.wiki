@@ -13,3 +13,4 @@
 - #### Retorno:
 `bool:` Devuelve true si se encontró al menos un error, de lo contrario, devuelve false.
 
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_3.png" alt="program_2_6" style="width: 500px;"/>
