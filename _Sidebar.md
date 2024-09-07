@@ -14,3 +14,4 @@
 - [Program_2_3](PES_2_3)
 - [Program_2_4](PES_2_4)
 - [Program_2_5](PES_2_5)
+- [Program_2_6](PES_2_6)
