@@ -4,7 +4,6 @@
 - [Program_2_2](PEN_2_2)
 - [Program_2_3](PEN_2_3)
 - [Program_2_4](PEN_2_4)
-- [Program_2_5](PEN_2_5)
 
 
 ## Español.
