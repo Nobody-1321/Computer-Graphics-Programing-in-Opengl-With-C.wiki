@@ -74,4 +74,4 @@ void main(void) {
 ### Resumen:
 Este **vertex shader** determina la posición de los tres vértices del triángulo basándose en su identificador (gl_VertexID). El triángulo se mueve horizontalmente a lo largo del eje X mediante el uso de la variable uniforme offset. El valor de offset se actualiza desde el programa principal de OpenGL en cada frame, permitiendo animar el triángulo (moverlo de un lado a otro).
 
- <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_6.png" alt="program_2_6" style="width: 500px;"/>
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_6.gif" alt="program_2_6" style="width: 500px;"/>
