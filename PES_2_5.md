@@ -70,3 +70,4 @@ void main(void)
 - #### Descripción detallada:
 Este shader establece el color de cada fragmento que pasa por él como un color azul completamente opaco (vec4(0.0, 0.0, 1.0, 1.0)). El valor de salida se almacena en la variable color, que luego será utilizado para renderizar en pantalla el color de los fragmentos.
 
+ <img src="https://github.com/Nobody-1321/Computer-Graphics-Programing-in-Opengl-With-C/blob/master/gallery/program_2_5.png" alt="program_2_6" style="width: 500px;"/>
